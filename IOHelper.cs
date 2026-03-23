@@ -22,7 +22,7 @@ public sealed class IOHelper
         IgnoreInaccessible = true,
         MatchCasing = MatchCasing.CaseInsensitive,
         MatchType = MatchType.Simple,
-        RecurseSubdirectories = false,
+        RecurseSubdirectories = true,
         ReturnSpecialDirectories = false
     };
 
